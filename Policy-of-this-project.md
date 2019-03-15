@@ -1,4 +1,4 @@
-Thank you all. We got many pull requests and issues. We really appreciate such enormous contributions from all over the world. However, getting so many pull requests, now we need to clarify the policy of this project to avoid the things getting messy.
+Thank you all. We got many pull requests and issues. We really appreciate such enormous contributions from all over the world. Getting so many pull requests, now we need to clarify the policy of this project to avoid the things getting messy.
 
 ## About README.md
 
