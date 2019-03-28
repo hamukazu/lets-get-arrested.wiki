@@ -13,6 +13,9 @@ Japanese 日本語
 Chinese 中国語
 * [InfoQ](https://www.infoq.cn/article/tRjjie9_OE21jeo7vBo2)
 
+French フランス語
+* [clubic](https://www.clubic.com/insolite/actualite-851745-japonaise-13-ans-inculpee-blague-boucle-infinie-javascript.html)
+
 Italian イタリア語
 * [trovalost](https://trovalost.it/ragazzina-di-13-anni-arrestata-per-uno-script-in-javascript/)
 
