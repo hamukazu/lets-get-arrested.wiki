@@ -1,4 +1,5 @@
-## Media exposure of this project このプロジェクトが取り上げられた記事
+## Media exposure of this project
+## このプロジェクトが取り上げられた記事
 
 English 英語
 * [arsTechnica](https://arstechnica.com/tech-policy/2019/03/japanese-police-charge-13-year-old-girl-for-infinite-javascript-popup-prank/)
@@ -18,5 +19,6 @@ Italian イタリア語
 Polish ポーランド語
 * [justgeek.it](https://geek.justjoin.it/prank-czy-przestepstwo-13-letnia-japonka-oskarzona-o-rozsylanie-malwareu/)
 
-## Other related news その他の関連記事
+## Other related news
+## その他の関連記事
 
