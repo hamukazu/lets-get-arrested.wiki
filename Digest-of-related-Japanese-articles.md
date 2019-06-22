@@ -14,3 +14,6 @@ This reports the investigation of police about this case.
 
 The police visited Mr. A (anonymous) with a search warrant at 6:30am. Mr. A was told that his house was searched because he posted a URL in a bulletin board system. The URL is for an infinite loop of popups. A police officer said it is a malware which will cause a malfunction on a PC.
 
+### [神戸地検、「ブラクラ貼った」と書類送検された男性2人を起訴猶予処分に　「ウイルス罪に該当」との認識は変わらず](https://nlab.itmedia.co.jp/nl/articles/1905/27/news134.html)
+
+(preparing)
