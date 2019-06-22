@@ -10,7 +10,7 @@ This article contains an interview with Hyogo Prefectural Police as a response t
 
 ### [「あなたブラクラ貼ったでしょ？」→39歳男性を書類送検　検挙男性が明かす「兵庫県警“決めつけ”捜査の実態」 ](https://nlab.itmedia.co.jp/nl/articles/1903/18/news055.html)
 
-Reports the investigation of police about this case.
+This reports the investigation of police about this case.
 
-The police visited Mr. A (anonymous) with a search warrant at 6:30am. 
+The police visited Mr. A (anonymous) with a search warrant at 6:30am. The police said that they are searching his house because he posted a URL in a bulletin board system. The URL is for an infinite loop of popups. A police officer said it is a malware which will cause a malfunction on a PC.
 
