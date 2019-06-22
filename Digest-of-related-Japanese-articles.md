@@ -12,5 +12,5 @@ This article contains an interview with Hyogo Prefectural Police as a response t
 
 This reports the investigation of police about this case.
 
-The police visited Mr. A (anonymous) with a search warrant at 6:30am. The police said that they are searching his house because he posted a URL in a bulletin board system. The URL is for an infinite loop of popups. A police officer said it is a malware which will cause a malfunction on a PC.
+The police visited Mr. A (anonymous) with a search warrant at 6:30am. Mr. A was told that his house was searched because he posted a URL in a bulletin board system. The URL is for an infinite loop of popups. A police officer said it is a malware which will cause a malfunction on a PC.
 
