@@ -2,7 +2,7 @@ This page shows digest of related Japanese articles for English speakers.
 
 ### [消せない画面…不正ＵＲＬ貼り付けた疑いで中１女子ら家宅捜索](https://www.sanspo.com/geino/news/20190304/tro19030418410013-n1.html)
 
-Hohyogo Prefectural Police questioned and charged a 13-year-old school girl for sharing the link to an infinite loop of alert. They also searched the house of two adults for the same reason. 
+Hyogo Prefectural Police questioned and charged a 13-year-old school girl for sharing the link to an infinite loop of alert. They also searched the house of two adults for the same reason. 
 
 ### [「みんなで逮捕されようプロジェクト」がネット上で拡散中～サイバー犯罪対策課は「自分の子どもにもそんなことが言えるのか」と反発](https://www.data-max.co.jp/article/28329)
 
